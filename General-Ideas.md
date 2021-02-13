@@ -11,3 +11,14 @@
 - Desert city is a loose coalition of like-minded tribes
 - Mountain city is full of dim-witted or mislead individuals who worship the fake machine god under the city
 
+### Music options
+- Electronic?
+- Rock for encounters/battles
+- Metal
+- Ambience - sense of loneliness in the wastes between cities?
+
+### Miscellany
+- Fishing mini game
+- Card mini game
+- Hacker character with cards that upgrade hacking ability
+- Zatarambos
